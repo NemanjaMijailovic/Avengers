@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avengers Fan Hub - Fan Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="zaglavlje">
+    <h1 class="logo">AVENGERS FAN HUB</h1>
+    <ul class="navigacija">
+      <li><a href="index.html">Početna</a></li>
+      <li><a href="phase1.html">Phase 1</a></li>
+      <li><a href="phase2.html">Phase 2</a></li>
+      <li><a href="phase3.html">Phase 3</a></li>
+      <li><a href="phase4.html">Phase 4</a></li>
+      <li><a href="phase5.html">Phase 5</a></li>
+      <li><a href="phase6.html">Phase 6</a></li>
+      <li><a href="fanclub.html" class="aktivan">Fan Club</a></li>
+    </ul>
+  </div>
+
+  <div class="sekcija">
+    <h2 class="naslov-sekcije">Učlanjenje u Avengers Fan Club</h2>
+    <p class="opis-faze">Popuni formular dole i postani zvanični član našeg Avengers fan kluba.</p>
+
+    <form class="forma-klub" action="#" method="post">
+      <div class="polje">
+        <label for="ime">Ime i prezime:</label>
+        <input type="text" id="ime" name="ime" placeholder="Ime i prezime" required>
+      </div>
+
+      <div class="polje">
+        <label for="nadimak">Omiljeni heroj:</label>
+        <input type="text" id="nadimak" name="nadimak" placeholder="Npr ironman">
+      </div>
+
+      <div class="polje">
+        <label for="email">E-mail adresa:</label>
+        <input type="email" id="email" name="email" placeholder="ime@gmail.com" required>
+      </div>
+
+      <div class="polje">
+        <label for="faza">Omiljena Marvel faza:</label>
+        <select id="faza" name="faza">
+          <option value="phase1">Phase One (2008–2012)</option>
+          <option value="phase2">Phase Two (2013–2015)</option>
+          <option value="phase3">Phase Three (2016–2019)</option>
+          <option value="phase4">Phase Four (2021–2022)</option>
+          <option value="phase5">Phase Five (2023–2025)</option>
+          <option value="phase6">Phase Six (2025–2027)</option>
+        </select>
+      </div>
+
+      <div class="polje">
+        <label>Izaberi tim:</label>
+        <div class="izbor-grupa">
+          <label class="izbor-stavka"><input type="radio" name="tim" value="ironman" checked> Team Iron Man</label>
+          <label class="izbor-stavka"><input type="radio" name="tim" value="cap"> Team Captain America</label>
+        </div>
+      </div>
+
+      <div class="polje">
+        <label>Želim obaveštenja o:</label>
+        <div class="izbor-grupa">
+          <label class="izbor-stavka"><input type="checkbox" name="vesti" value="maratoni"> Filmskim maratonima</label>
+          <label class="izbor-stavka"><input type="checkbox" name="vesti" value="novi-filmovi"> Novim Marvel najavama</label>
+        </div>
+      </div>
+
+      <div class="polje">
+        <label for="poruka">Zašto voliš Avengers franšizu?</label>
+        <textarea id="poruka" name="poruka" rows="4" placeholder="Napiši kratku poruku za klub..."></textarea>
+      </div>
+
+      <button type="submit" class="dugme-prijava">Prijavi se</button>
+      <button type="reset" class="dugme-reset">Obriši unos</button>
+    </form>
+
+    <div class="okvir-pogodnosti">
+      <h3>Šta dobijaju članovi</h3>
+      <ul>
+        <li>Diskusije o filmovima i teorijama</li>
+        <li>Rangiranje omiljenih filmova</li>
+        <li>Obaveštenja o novostima i premijerama</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="podnozje">
+    <p>Avengers Fan Hub — Fan Club</p>
+    <p><a href="index.html">Nazad na Početnu</a></p>
+  </div>
+
+</body>
+</html>
